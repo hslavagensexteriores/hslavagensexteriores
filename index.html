@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HS Lavagens Exteriores | Lavagem de telhados, fachadas e pavimentos</title>
 
-<meta name="description" content="HS Lavagens Exteriores: lavagem de telhados, fachadas, pavimentos e muros. Peça o seu orçamento por telefone ou WhatsApp.">
+<meta name="description" content="HS Lavagens Exteriores: lavagem de telhados, fachadas, pavimentos, muros e vidros. Peça o seu orçamento por telefone ou WhatsApp.">
 
 <meta name="theme-color" content="#0A2540">
 <link rel="icon" type="image/webp" href="img/logo.webp">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:title" content="HS Lavagens Exteriores | Lavagem de telhados, fachadas e pavimentos">
-<meta property="og:description" content="Retiramos musgo, líquenes e sujidade de telhados, fachadas, pavimentos e muros. Peça orçamento por telefone ou WhatsApp.">
+<meta property="og:description" content="Retiramos musgo, líquenes e sujidade de telhados, fachadas, pavimentos, muros e vidros. Peça orçamento por telefone ou WhatsApp.">
 <meta property="og:image" content="img/logo.webp">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"HS Lavagens Exteriores","telephone":"+351969089268","email":"hs.orcamentos2026@hotmail.com","image":"img/logo.webp","description":"Lavagem de telhados, fachadas, pavimentos e muros.","sameAs":["https://www.facebook.com/share/1KH9NAy1fb/","https://www.instagram.com/heldersilva.lavagem.exteriores/"]}
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"HS Lavagens Exteriores","telephone":"+351969089268","email":"hs.orcamentos2026@hotmail.com","image":"img/logo.webp","description":"Lavagem de telhados, fachadas, pavimentos, muros e vidros.","sameAs":["https://www.facebook.com/share/1KH9NAy1fb/","https://www.instagram.com/heldersilva.lavagem.exteriores/"]}
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1088,6 +1088,23 @@
         .hero-shot{ aspect-ratio:4/5; }
         .hero-visual{ padding:10px; }
     }
+
+    .hero-link{ display:inline-flex; align-items:center; gap:6px; margin-top:10px; color: var(--amber); font-weight:600; font-size:14.5px; }
+    .hero-link:hover{ text-decoration:underline; text-underline-offset:3px; }
+    .hero-visual figcaption{ display:flex; flex-direction:column; align-items:flex-start; }
+    .services-grid{ grid-template-columns: repeat(6, 1fr); }
+    .services-grid .service{ grid-column: span 2; }
+    .services-grid .service:nth-child(4), .services-grid .service:nth-child(5){ grid-column: span 3; }
+    .services-grid .service-wide{ grid-column: 1 / -1; }
+    @media (max-width: 1100px){
+        .services-grid{ grid-template-columns: repeat(2, 1fr); }
+        .services-grid .service, .services-grid .service:nth-child(4){ grid-column: span 1; }
+        .services-grid .service:nth-child(5){ grid-column: span 2; }
+    }
+    @media (max-width: 680px){
+        .services-grid{ grid-template-columns: 1fr; }
+        .services-grid .service, .services-grid .service:nth-child(5){ grid-column: auto; }
+    }
 </style>
 </head>
 <body>
@@ -1130,7 +1147,7 @@
             <h1>Tiramos o musgo, os líquenes e a sujidade do exterior da sua casa.</h1>
 
             <p class="hero-description">
-                Lavamos telhados, fachadas, pavimentos e muros.
+                Lavamos telhados, fachadas, pavimentos, muros e vidros.
                 Diga-nos o que precisa de limpar e damos-lhe um
                 orçamento sem compromisso.
             </p>
@@ -1159,7 +1176,12 @@
                     <span class="badge badge-after">Depois</span>
                 </div>
             </div>
-            <figcaption>Telhas e cumeeiras sem líquenes nem musgo.</figcaption>
+            <figcaption>
+                Telhas e cumeeiras sem líquenes nem musgo.
+                <a href="#trabalhos" class="hero-link">Ver todos os trabalhos
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+            </figcaption>
         </figure>
 
     </div>
@@ -1212,6 +1234,14 @@
                 </div>
                 <h3>Muros</h3>
                 <p>Limpamos muros em granito e noutros materiais exteriores.</p>
+            </article>
+
+            <article class="service">
+                <div class="service-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16"/></svg>
+                </div>
+                <h3>Vidros</h3>
+                <p>Limpamos os vidros e as janelas do exterior da casa.</p>
             </article>
 
             <article class="service service-wide">
@@ -1469,7 +1499,7 @@
 
             <details>
                 <summary>Que superfícies lavam?</summary>
-                <p>Telhados, fachadas, pavimentos e muros. Se a sua superfície não estiver nesta lista, envie-nos uma fotografia e dizemos-lhe se a podemos lavar.</p>
+                <p>Telhados, fachadas, pavimentos, muros e vidros. Se a sua superfície não estiver nesta lista, envie-nos uma fotografia e dizemos-lhe se a podemos lavar.</p>
             </details>
 
             <details>
@@ -1570,7 +1600,7 @@
             <a href="#inicio" class="logo logo-chip" aria-label="HS Lavagens Exteriores, início">
                 <img src="img/logo.webp" alt="HS Lavagens Exteriores" width="560" height="521" loading="lazy" class="logo-img">
             </a>
-            <p>Lavagem de telhados, fachadas, pavimentos e muros.</p>
+            <p>Lavagem de telhados, fachadas, pavimentos, muros e vidros.</p>
         </div>
 
         <div>
