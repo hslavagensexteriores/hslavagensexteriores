@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HS Lavagens Exteriores | Lavagem de telhados, fachadas e pavimentos</title>
 
-<meta name="description" content="HS Lavagens Exteriores: lavagem de telhados, fachadas, pavimentos, muros e vidros. Peça o seu orçamento por telefone ou WhatsApp.">
+<meta name="description" content="HS Lavagens Exteriores: lavagem de telhados, fachadas, pavimentos e muros. Peça o seu orçamento por telefone ou WhatsApp.">
 
 <meta name="theme-color" content="#0A2540">
 <link rel="icon" type="image/webp" href="img/logo.webp">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:title" content="HS Lavagens Exteriores | Lavagem de telhados, fachadas e pavimentos">
-<meta property="og:description" content="Retiramos musgo, líquenes e sujidade de telhados, fachadas, pavimentos, muros e vidros. Peça orçamento por telefone ou WhatsApp.">
+<meta property="og:description" content="Retiramos musgo, líquenes e sujidade de telhados, fachadas, pavimentos e muros. Peça orçamento por telefone ou WhatsApp.">
 <meta property="og:image" content="img/logo.webp">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"HS Lavagens Exteriores","telephone":"+351969089268","email":"hs.orcamentos2026@hotmail.com","image":"img/logo.webp","description":"Lavagem de telhados, fachadas, pavimentos, muros e vidros.","sameAs":["https://www.facebook.com/share/1KH9NAy1fb/","https://www.instagram.com/heldersilva.lavagem.exteriores/"]}
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"HS Lavagens Exteriores","telephone":"+351969089268","email":"hs.orcamentos2026@hotmail.com","image":"img/logo.webp","description":"Lavagem de telhados, fachadas, pavimentos e muros.","sameAs":["https://www.facebook.com/share/1KH9NAy1fb/","https://www.instagram.com/heldersilva.lavagem.exteriores/"]}
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -954,6 +954,9 @@
     .trust-item:last-child{ border-right:0; padding-right:0; }
     .trust-item strong{ font-size:19px; }
     .trust-item span{ font-size:13px; }
+    .trust-link{ display:block; color:inherit; }
+    .trust-link span{ color: var(--teal-deep); font-weight:600; text-decoration:underline; text-underline-offset:3px; text-decoration-color: rgba(26,77,120,.35); }
+    .trust-link:hover span{ text-decoration-color: currentColor; }
     .hero-visual{ min-height:500px; }
     .hero-visual::after{
         content:""; position:absolute; inset:0; pointer-events:none;
@@ -1063,52 +1066,9 @@
         .faq-list summary{ font-size:16.5px; padding:14px 18px; }
         .faq-list details p{ padding:0 18px 18px; }
     }
-
-    /* ESTRUTURA CURTA */
-    .hero-note{ margin-top:18px; font-size:14.5px; color: var(--muted); max-width:46ch; }
-    .hero-buttons{ margin-top:30px; }
-    .hero-visual{
-        min-height:0; padding:14px; display:flex; flex-direction:column; gap:14px;
-        background: linear-gradient(155deg, var(--navy) 0%, var(--navy-2) 55%, var(--teal) 130%);
-    }
-    .hero-visual::after{ display:none; }
-    .hero-photos{ display:grid; grid-template-columns:1fr 1fr; gap:8px; position:relative; z-index:1; }
-    .hero-shot{ position:relative; border-radius:16px; overflow:hidden; aspect-ratio:3/4; background:var(--navy-2); }
-    .hero-shot img{ width:100%; height:100%; object-fit:cover; }
-    .hero-visual figcaption{ color:#fff; font-size:15px; padding:0 8px 6px; position:relative; z-index:1; }
-    .badge{ text-transform:none; letter-spacing:.2px; font-size:13px; }
-    .services-grid{ grid-template-columns: repeat(4, 1fr); grid-auto-rows:auto; }
-    .service{ min-height:0; }
-    .contact-card-primary{ border-color: rgba(74,224,124,.45); background: rgba(34,195,94,.10); }
-    .contact-card-primary:hover{ background: rgba(34,195,94,.16); }
-    .section-heading{ align-items:flex-end; }
-    @media (max-width: 1100px){ .services-grid{ grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 680px){
-        .services-grid{ grid-template-columns: 1fr; }
-        .hero-shot{ aspect-ratio:4/5; }
-        .hero-visual{ padding:10px; }
-    }
-
-    .hero-link{ display:inline-flex; align-items:center; gap:6px; margin-top:10px; color: var(--amber); font-weight:600; font-size:14.5px; }
-    .hero-link:hover{ text-decoration:underline; text-underline-offset:3px; }
-    .hero-visual figcaption{ display:flex; flex-direction:column; align-items:flex-start; }
-    .services-grid{ grid-template-columns: repeat(6, 1fr); }
-    .services-grid .service{ grid-column: span 2; }
-    .services-grid .service:nth-child(4), .services-grid .service:nth-child(5){ grid-column: span 3; }
-    .services-grid .service-wide{ grid-column: 1 / -1; }
-    @media (max-width: 1100px){
-        .services-grid{ grid-template-columns: repeat(2, 1fr); }
-        .services-grid .service, .services-grid .service:nth-child(4){ grid-column: span 1; }
-        .services-grid .service:nth-child(5){ grid-column: span 2; }
-    }
-    @media (max-width: 680px){
-        .services-grid{ grid-template-columns: 1fr; }
-        .services-grid .service, .services-grid .service:nth-child(5){ grid-column: auto; }
-    }
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.42-1.36a9.87 9.87 0 0 0 4.62 1.15h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2Zm0 17.9h-.01a8.16 8.16 0 0 1-4.16-1.14l-.3-.18-3.08.77.82-3-.2-.31a8.03 8.03 0 0 1-1.27-4.32c0-4.47 3.66-8.13 8.19-8.13 2.19 0 4.24.85 5.78 2.4a8.05 8.05 0 0 1 2.4 5.77c0 4.47-3.66 8.14-8.17 8.14Zm4.48-6.1c-.24-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.24-.64.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.53.12.16 1.73 2.64 4.2 3.7.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.66-1.17.21-.58.21-1.08.15-1.18-.06-.1-.22-.16-.46-.28Z"/></symbol></svg>
 <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
 <!-- =========================================================
      CABEÇALHO
@@ -1124,10 +1084,10 @@
         <nav aria-label="Principal">
             <a href="#servicos">Serviços</a>
             <a href="#trabalhos">Trabalhos</a>
-            <a href="#perguntas">Perguntas</a>
+            <a href="#como-funciona">Como funciona</a>
             <a href="#contactos">Contactos</a>
             <a href="tel:+351969089268" class="nav-call" aria-label="Ligar para 969 089 268"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
-            <a href="https://wa.me/351969089268?text=Ol%C3%A1%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20lavagem%20exterior." target="_blank" rel="noopener" class="nav-cta">Pedir orçamento</a>
+            <a href="#contactos" class="nav-cta">Pedir orçamento</a>
         </nav>
 
     </div>
@@ -1144,45 +1104,120 @@
     <div class="container hero-inner">
 
         <div>
+            <div class="tag">
+                <span class="tag-dot"></span>
+                Disponível para novos orçamentos
+            </div>
+
             <h1>Tiramos o musgo, os líquenes e a sujidade do exterior da sua casa.</h1>
 
             <p class="hero-description">
-                Lavamos telhados, fachadas, pavimentos, muros e vidros.
+                Lavamos telhados, fachadas, pavimentos e muros.
                 Diga-nos o que precisa de limpar e damos-lhe um
                 orçamento sem compromisso.
             </p>
 
             <div class="hero-buttons">
-                <a href="https://wa.me/351969089268?text=Ol%C3%A1%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20lavagem%20exterior." target="_blank" rel="noopener" class="btn btn-whatsapp">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg>
-                    Pedir orçamento no WhatsApp
+                <a href="#contactos" class="btn btn-amber">Pedir orçamento</a>
+                <a href="https://wa.me/351969089268?text=Ol%C3%A1%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20lavagem%20exterior."
+                   target="_blank" rel="noopener" class="btn btn-whatsapp">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.42-1.36a9.87 9.87 0 0 0 4.62 1.15h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2Zm0 17.9h-.01a8.16 8.16 0 0 1-4.16-1.14l-.3-.18-3.08.77.82-3-.2-.31a8.03 8.03 0 0 1-1.27-4.32c0-4.47 3.66-8.13 8.19-8.13 2.19 0 4.24.85 5.78 2.4a8.05 8.05 0 0 1 2.4 5.77c0 4.47-3.66 8.14-8.17 8.14Zm4.48-6.1c-.24-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.24-.64.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.53.12.16 1.73 2.64 4.2 3.7.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.66-1.17.21-.58.21-1.08.15-1.18-.06-.1-.22-.16-.46-.28Z"/></svg>
+                    WhatsApp
                 </a>
                 <a href="tel:+351969089268" class="btn btn-ghost">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                     969 089 268
                 </a>
             </div>
-            <p class="hero-note">Envie fotografias do que quer limpar e respondemos assim que possível.</p>
-        </div>
 
-        <figure class="hero-visual">
-            <div class="hero-photos">
-                <div class="hero-shot">
-                    <img src="img/telhado2-antes.webp" alt="Cumeeira com líquenes, antes da lavagem" width="960" height="1280" fetchpriority="high">
-                    <span class="badge">Antes</span>
+            <div class="hero-trust">
+                <div class="trust-item">
+                    <strong>Sem compromisso</strong>
+                    <span>Orçamento por chamada ou WhatsApp</span>
                 </div>
-                <div class="hero-shot">
-                    <img src="img/telhado2-depois.webp" alt="Cumeeira limpa, depois da lavagem" width="960" height="1280">
-                    <span class="badge badge-after">Depois</span>
+                <a href="#trabalhos" class="trust-item trust-link">
+                    <strong>Trabalhos reais</strong>
+                    <span>Veja o antes e o depois
+                    </span>
+                </a>
+                <div class="trust-item">
+                    <strong>Vários materiais</strong>
+                    <span>Telha, granito, pintura e vidros</span>
                 </div>
             </div>
-            <figcaption>
-                Telhas e cumeeiras sem líquenes nem musgo.
-                <a href="#trabalhos" class="hero-link">Ver todos os trabalhos
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </div>
+
+        <div class="hero-visual">
+            <div class="sweep"></div>
+
+            <div class="visual-logo"><img src="img/logo.webp" alt="" width="560" height="521"></div>
+
+            <div class="visual-content">
+                <h2>Veja o antes e o depois dos nossos trabalhos.</h2>
+                <div class="visual-list">
+                    <span>Fachadas</span>
+                    <span>Telhados</span>
+                    <span>Pavimentos</span>
+                    <span>Muros</span>
+                </div>
+                <a href="#trabalhos" class="btn btn-amber">Ver trabalhos
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </a>
-            </figcaption>
-        </figure>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =========================================================
+     SOBRE
+========================================================= -->
+
+<section class="section" id="empresa">
+    <div class="container about">
+
+        <div>
+            <div class="kicker">Quem somos</div>
+            <h2 class="section-title">Lavamos o exterior da sua casa.</h2>
+        </div>
+
+        <div>
+            <div class="about-text">
+                <p>
+                    A HS Lavagens Exteriores limpa telhados com musgo e líquenes,
+                    fachadas com humidade, calçadas e muros de granito.
+                </p>
+                <p>
+                    Cada trabalho começa por ver a superfície e perceber o que
+                    pretende. Só depois damos preço.
+                </p>
+            </div>
+
+            <div class="about-points">
+
+                <div class="about-point">
+                    <div class="point-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+                    </div>
+                    <div>
+                        <strong>Avaliação antes do preço</strong>
+                        <span>Vemos a superfície, o estado em que está e o resultado que quer.</span>
+                    </div>
+                </div>
+
+                <div class="about-point">
+                    <div class="point-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                    </div>
+                    <div>
+                        <strong>Trabalho acompanhado</strong>
+                        <span>Do primeiro contacto à entrega, estamos disponíveis para esclarecer as suas dúvidas.</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
 
     </div>
 </section>
@@ -1197,12 +1232,29 @@
 
         <div class="section-heading">
             <div>
+                <div class="kicker">O que fazemos</div>
                 <h2 class="section-title">O que lavamos</h2>
             </div>
-            <p>Antes de dar preço, vemos a superfície, o estado em que está e o resultado que quer.</p>
+            <p>Quatro tipos de superfície, cada um com o método que lhe convém.</p>
         </div>
 
         <div class="services-grid">
+
+            <article class="service service-feature">
+                <div>
+                    <div class="service-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c5 6 8 10.2 8 14.2A8 8 0 0 1 4 17.2C4 13.2 7 9 12 3z"/></svg>
+                    </div>
+                    <h3>Lavagem de exteriores</h3>
+                    <p>Limpamos as superfícies exteriores da sua casa e escolhemos o método de acordo com o material e o estado em que estão.</p>
+                </div>
+                <div class="service-feature-footer">
+                    <a href="#contactos" style="color:inherit; display:flex; align-items:center; gap:6px;">
+                        Pedir orçamento
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </a>
+                </div>
+            </article>
 
             <article class="service">
                 <div class="service-icon">
@@ -1236,14 +1288,6 @@
                 <p>Limpamos muros em granito e noutros materiais exteriores.</p>
             </article>
 
-            <article class="service">
-                <div class="service-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16"/></svg>
-                </div>
-                <h3>Vidros</h3>
-                <p>Limpamos os vidros e as janelas do exterior da casa.</p>
-            </article>
-
             <article class="service service-wide">
                 <div class="service-icon">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
@@ -1270,9 +1314,10 @@
 
         <div class="section-heading">
             <div>
+                <div class="kicker">Trabalhos realizados</div>
                 <h2 class="section-title">Antes e depois</h2>
             </div>
-            <p>Trabalhos reais em fachadas, telhados e pavimentos. Toque numa fotografia para a ampliar.</p>
+            <p>Trabalhos reais em fachadas, telhados, pavimentos e vidros. Toque numa fotografia para a ampliar.</p>
         </div>
 
         <div class="work-tabs" role="group" aria-label="Filtrar por tipo de trabalho">
@@ -1420,7 +1465,8 @@
     <div class="container">
 
         <div style="text-align:center;">
-            <h2 class="section-title">Como funciona</h2>
+            <div class="kicker" style="justify-content:center;">Como funciona</div>
+            <h2 class="section-title">Como pedir o seu orçamento</h2>
         </div>
 
         <div class="process-grid">
@@ -1456,18 +1502,6 @@
 
 
 <!-- =========================================================
-     ZONA DE ATUAÇÃO (ativar quando souber os concelhos)
-     <section class="section area-section" id="zona">
-         <div class="container">
-             <h2 class="section-title">Onde trabalhamos</h2>
-             <p>Trabalhamos em ... Se a sua zona não estiver na lista, pergunte-nos.</p>
-         </div>
-     </section>
-
-     OPINIÕES DE CLIENTES (ativar só com avaliações reais e autorizadas)
-========================================================= -->
-
-<!-- =========================================================
      PERGUNTAS FREQUENTES
 ========================================================= -->
 
@@ -1475,7 +1509,8 @@
     <div class="container faq">
 
         <div>
-            <h2 class="section-title">Perguntas frequentes</h2>
+            <div class="kicker">Perguntas frequentes</div>
+            <h2 class="section-title">Antes de pedir o orçamento</h2>
             <p class="faq-intro">Não encontrou a resposta? Pergunte-nos por WhatsApp.</p>
             <a href="https://wa.me/351969089268?text=Ol%C3%A1%2C%20tenho%20uma%20pergunta%20sobre%20a%20lavagem." target="_blank" rel="noopener" class="btn btn-whatsapp">Fazer uma pergunta</a>
         </div>
@@ -1499,13 +1534,40 @@
 
             <details>
                 <summary>Que superfícies lavam?</summary>
-                <p>Telhados, fachadas, pavimentos, muros e vidros. Se a sua superfície não estiver nesta lista, envie-nos uma fotografia e dizemos-lhe se a podemos lavar.</p>
+                <p>Telhados, fachadas, pavimentos e muros. Se a sua superfície não estiver nesta lista, envie-nos uma fotografia e dizemos-lhe se a podemos lavar.</p>
             </details>
 
             <details>
                 <summary>Quanto tempo demora o trabalho?</summary>
                 <p>Depende da área e do estado da superfície. Indicamos o prazo no orçamento.</p>
             </details>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =========================================================
+     BANNER WHATSAPP
+========================================================= -->
+
+<section class="section" style="padding-top:0;">
+    <div class="container">
+
+        <div class="whatsapp-banner">
+
+            <div class="whatsapp-copy">
+                <div class="kicker">WhatsApp</div>
+                <h2>Envie uma mensagem e peça o seu orçamento.</h2>
+                <p>Diga-nos o que quer limpar e junte fotografias. Respondemos assim que possível.</p>
+            </div>
+
+            <a href="https://wa.me/351969089268?text=Ol%C3%A1%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20lavagem%20exterior."
+               target="_blank" rel="noopener" class="btn btn-outline-light whatsapp-cta" style="background:#fff; color:var(--teal-deep); border:none;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.42-1.36a9.87 9.87 0 0 0 4.62 1.15h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2Zm0 17.9h-.01a8.16 8.16 0 0 1-4.16-1.14l-.3-.18-3.08.77.82-3-.2-.31a8.03 8.03 0 0 1-1.27-4.32c0-4.47 3.66-8.13 8.19-8.13 2.19 0 4.24.85 5.78 2.4a8.05 8.05 0 0 1 2.4 5.77c0 4.47-3.66 8.14-8.17 8.14Zm4.48-6.1c-.24-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.24-.64.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.53.12.16 1.73 2.64 4.2 3.7.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.66-1.17.21-.58.21-1.08.15-1.18-.06-.1-.22-.16-.46-.28Z"/></svg>
+                Abrir conversa
+            </a>
 
         </div>
 
@@ -1521,6 +1583,7 @@
     <div class="container contact-grid">
 
         <div>
+            <div class="kicker">Contactos</div>
             <h2 class="contact-title">Peça o seu orçamento.</h2>
             <p class="contact-description">
                 Ligue, escreva por WhatsApp ou envie um email. Diga-nos
@@ -1540,7 +1603,8 @@
                 </div>
             </a>
 
-            <a href="https://wa.me/351969089268?text=Ol%C3%A1%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20lavagem%20exterior." target="_blank" rel="noopener" class="contact-card contact-card-primary">
+            <a href="https://wa.me/351969089268?text=Ol%C3%A1%2C%20gostaria%20de%20pedir%20um%20or%C3%A7amento%20para%20lavagem%20exterior."
+               target="_blank" rel="noopener" class="contact-card">
                 <div class="contact-icon icon-whatsapp">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.81L2 22l5.42-1.36a9.87 9.87 0 0 0 4.62 1.15h.01c5.46 0 9.9-4.45 9.9-9.9C21.95 6.45 17.5 2 12.04 2Z"/></svg>
                 </div>
@@ -1600,7 +1664,7 @@
             <a href="#inicio" class="logo logo-chip" aria-label="HS Lavagens Exteriores, início">
                 <img src="img/logo.webp" alt="HS Lavagens Exteriores" width="560" height="521" loading="lazy" class="logo-img">
             </a>
-            <p>Lavagem de telhados, fachadas, pavimentos, muros e vidros.</p>
+            <p>Lavagem de telhados, fachadas, pavimentos e muros.</p>
         </div>
 
         <div>
@@ -1610,6 +1674,7 @@
                 <a href="#trabalhos">Trabalhos</a>
                 <a href="#como-funciona">Como funciona</a>
                 <a href="#perguntas">Perguntas frequentes</a>
+                <a href="#empresa">Quem somos</a>
                 <a href="#contactos">Contactos</a>
             </div>
         </div>
